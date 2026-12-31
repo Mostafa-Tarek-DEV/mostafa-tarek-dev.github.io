@@ -70,6 +70,9 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; text-wra
 h1 { font-size: clamp(2.75rem, 9vw, 5.5rem); font-weight: 600; letter-spacing: -.02em; line-height: 1; }
 .role { margin: 1.25rem 0 0; font: 400 clamp(1.3rem, 3.2vw, 1.85rem)/1.3 var(--display); color: var(--accent); text-wrap: balance; }
 .place { margin: .35rem 0 0; color: var(--muted); }
+.actions { margin: 1.5rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.25rem; border-radius: 4px; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; }
+.btn:hover { text-decoration: underline; }
 
 section {
   display: grid;
@@ -113,7 +116,7 @@ article li::marker { color: var(--accent); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  .top, .skip { display: none; }
+  .top, .skip, .actions { display: none; }
   .intro { padding: 0 0 1.5rem; }
   section { padding: 1rem 0; }
   article { break-inside: avoid; }
