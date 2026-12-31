@@ -108,7 +108,7 @@ article li::marker { color: var(--accent); }
   .intro img { width: 9rem; }
   section { grid-template-columns: minmax(0, 1fr); padding: 2rem 0; }
   .skills div { grid-template-columns: minmax(0, 1fr); }
-  .contact li { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0 .75rem; }
+  .contact li { grid-template-columns: 5rem minmax(0, 1fr); gap: 0 .75rem; }
   .contact li a { padding: .6rem 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
